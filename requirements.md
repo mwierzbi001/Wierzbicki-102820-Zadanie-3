@@ -19,3 +19,16 @@ Define your project title above.
 - List any limitations or constraints
 - Technology stack preferences
 - Python version requirements
+
+# Enviroment
+Program run in python venv.
+Dependencies managed by pip.
+Helper scripts created should be for
+- running program
+- running tests
+- linting
+- formatting
+
+# tools
+use pylint for linting
+use black for formatting

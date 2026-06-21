@@ -52,3 +52,52 @@ python -m pytest test_main.py -v
 # 5. Run the solution
 python main.py
 ```
+
+## Security Review
+
+**File**: `.github/agents/security-review.agent.md`
+
+**Purpose**: Performs a structured security review of workspace code, dependencies, and configuration.
+
+**How to Use**:
+1. Run the security review agent on the workspace.
+2. Review the security summary and issue list.
+3. Apply fixes based on recommended actions.
+
+**Features**:
+- ✓ Code and dependency security assessment
+- ✓ Config and secrets review
+- ✓ Actionable remediation guidance
+- ✓ Severity-based findings
+
+**Output**:
+- Summary of security concerns
+- Severity classification for issues
+- File-specific findings and remediation suggestions
+- Dependency risk recommendations
+- Suggested follow-up security checks
+
+## README Documentation
+
+**File**: `.github/agents/readme-documentation.agent.md`
+
+**Purpose**: Generates or improves README.md content for the repository.
+
+**How to Use**:
+1. Run the README documentation agent in the workspace.
+2. Review the generated README content.
+3. Update or refine the file as needed.
+
+**Features**:
+- ✓ Project overview and purpose
+- ✓ Installation and setup guidance
+- ✓ Usage examples and test instructions
+- ✓ Contribution and support notes
+
+**Output**:
+- A clear, structured `README.md`
+- Setup and installation steps
+- Usage examples and commands
+- Testing and contribution guidance
+- Notes on maintainers and support
+
